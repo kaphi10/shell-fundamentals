@@ -1,0 +1,34 @@
+==========================================
+        NETWORK HEALTH CHECK REPORT
+==========================================
+
+1. SERVER INFORMATION
+----------------------
+Hostname      : DESKTOP-HFFFLG7
+Current User  : USER
+Date and Time : Tue, Jul  7, 2026  5:18:10 PM
+
+2. NETWORK INFORMATION
+-----------------------
+IP Address      : 192.168.191.126
+Default Gateway : Not Found
+DNS Server      : Not Found
+
+3. INTERNET CONNECTIVITY
+-------------------------
+Internet Connectivity: UP
+
+4. DNS RESOLUTION
+------------------
+DNS Resolution: WORKING
+
+5. WEBSITE AVAILABILITY
+------------------------
+google.com : UP
+github.com : UP
+amazon.com : DOWN
+
+==========================================
+Report generated successfully.
+Saved as: network_report.txt
+==========================================
